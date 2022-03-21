@@ -42,9 +42,12 @@ protected:
             const GoalInput& input, SimTK::Vector& cost) const override;
 
  private:
+    mutable SimTK::State _stateCopy;
+    mutable Model m_model;
     OpenSim_DECLARE_PROPERTY(divide_by_displacement, bool,
         "Divide by the model's displacement over the phase (default: "
         "false)");
+    
     void constructProperties();
 };
 
