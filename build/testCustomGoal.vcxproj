@@ -114,7 +114,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>Debug\osimMocoCoordinateAccelerationGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>Debug\osimMocoMaxCoordinateGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>true</GenerateDebugInformation>
@@ -157,7 +157,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>Release\osimMocoCoordinateAccelerationGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>Release\osimMocoMaxCoordinateGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>false</GenerateDebugInformation>
@@ -200,7 +200,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>MinSizeRel\osimMocoCoordinateAccelerationGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>MinSizeRel\osimMocoMaxCoordinateGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>false</GenerateDebugInformation>
@@ -242,7 +242,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>RelWithDebInfo\osimMocoCoordinateAccelerationGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>RelWithDebInfo\osimMocoMaxCoordinateGoal.lib;C:\OpenSim 4.3\sdk\lib\osimExampleComponents.lib;C:\OpenSim 4.3\sdk\lib\osimMoco.lib;C:\OpenSim 4.3\sdk\lib\osimTools.lib;C:\OpenSim 4.3\sdk\lib\osimAnalyses.lib;C:\OpenSim 4.3\sdk\lib\osimActuators.lib;C:\OpenSim 4.3\sdk\lib\osimSimulation.lib;C:\OpenSim 4.3\sdk\lib\osimCommon.lib;C:\OpenSim 4.3\sdk\spdlog\lib\spdlog\spdlog.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKsimbody.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKmath.lib;C:\OpenSim 4.3\sdk\Simbody\lib\SimTKcommon.lib;C:\OpenSim 4.3\sdk\Simbody\lib\liblapack.lib;C:\OpenSim 4.3\sdk\Simbody\lib\libblas.lib;C:\OpenSim 4.3\sdk\lib\osimLepton.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>true</GenerateDebugInformation>
@@ -328,9 +328,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\oneill_lab\Desktop\MOCOPROJECTS\MocoExtendProblem\build\osimMocoCoordinateAccelerationGoal.vcxproj">
-      <Project>{BC4242DB-897E-30B1-9555-513E12E508C1}</Project>
-      <Name>osimMocoCoordinateAccelerationGoal</Name>
+    <ProjectReference Include="C:\Users\oneill_lab\Desktop\MOCOPROJECTS\MocoExtendProblem\build\osimMocoMaxCoordinateGoal.vcxproj">
+      <Project>{585D7B42-1E9C-3174-90D1-7B7D14CDE3F3}</Project>
+      <Name>osimMocoMaxCoordinateGoal</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
