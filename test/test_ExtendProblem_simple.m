@@ -109,4 +109,3 @@ d = ReadOpenSimData('./output/sliding_mass_solution.sto');
 plot(d.data(:,1),d.data(:,2));
 xlim([0 1]);
 ylim([-10 10]);
-
