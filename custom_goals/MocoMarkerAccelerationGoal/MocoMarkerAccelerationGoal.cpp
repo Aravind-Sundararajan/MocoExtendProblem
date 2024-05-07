@@ -10,7 +10,7 @@ using SimTK::Vec3;
 
 
 void MocoMarkerAccelerationGoal::constructProperties() {
-    constructProperty_marker_name("");
+    constructProperty_marker_name("/markerSet/testMarker");
     constructProperty_divide_by_displacement(false);
 }
 
