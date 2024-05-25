@@ -200,6 +200,8 @@ elseif j ==5
     ep.addMocoCOPGoal('center_of_pressure', 10.0, 1, false);
 end
 
+
+
 % A custom goal for minimizing acceleration per distance. Uses an explicit
 % formulation.
 % Author: A. Sundarajan, MWU
